@@ -1,0 +1,62 @@
+{
+  "name": "lifevor-mcp",
+  "version": "0.1.0",
+  "description": "Official Model Context Protocol (MCP) server for Lifevor — 15 deterministic calculation tools for print color matching, electrical engineering, construction measurements, finance/FIRE, fitness, D&D 5e CR, and PoE/WoW Classic gaming.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "lifevor-mcp": "./dist/cli.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "lifevor",
+    "calculator",
+    "pantone",
+    "ciede2000",
+    "electrical",
+    "fire-calculator",
+    "dnd-5e",
+    "path-of-exile"
+  ],
+  "author": "Lifevor <team@lifevor.com>",
+  "license": "MIT",
+  "homepage": "https://lifevor.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lifevor/lifevor-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lifevor/lifevor-mcp/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "check-types": "tsc --noEmit -p tsconfig.json",
+    "test": "vitest run",
+    "start": "node dist/cli.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.3",
+    "typescript": "5.9.2",
+    "vitest": "^4.1.8"
+  }
+}
